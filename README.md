@@ -8,6 +8,15 @@ A Khmer-inspired watch face for Amazfit watches, built around an Angkor-style mo
 
 Most watch faces for Amazfit watches look generic: dark backgrounds, standard digital clocks, no local identity. There is no simple Khmer-inspired watch face that still keeps the essentials (time, date, battery, step count) readable at a glance on a small screen.
 
+## Design concepts
+
+Three directions explored for the Amazfit Bip 6 (390 x 450 px). Each includes a RUN button that opens the running page and step progress toward the daily goal.
+
+| Angkor | Chnam Thmey | Phum |
+| --- | --- | --- |
+| <img src="designs/01-angkor/mockup.png" width="240" alt="Angkor watch face mockup"> | <img src="designs/02-chnam-thmey/mockup.png" width="240" alt="Chnam Thmey watch face mockup"> | <img src="designs/03-phum/mockup.png" width="240" alt="Phum watch face mockup"> |
+| Minimal green Angkor Wat at dawn | Bright festive Khmer countryside | Warm green Khmer village |
+
 ## How it works
 
 1. The watch face renders a static Angkor-inspired background image sized for the target device.
