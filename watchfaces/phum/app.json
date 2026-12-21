@@ -1,8 +1,8 @@
 {
   "configVersion": "v3",
   "app": {
-    "appId": 20013,
-    "appName": "Phum",
+    "appId": 1143062,
+    "appName": "Khmer Village",
     "appType": "watchface",
     "version": {
       "code": 1,
@@ -43,7 +43,7 @@
   },
   "i18n": {
     "en-US": {
-      "appName": "Phum"
+      "appName": "Khmer Village"
     }
   },
   "defaultLanguage": "en-US",
