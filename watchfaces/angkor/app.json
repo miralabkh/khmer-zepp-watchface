@@ -1,0 +1,35 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 20011,
+    "appName": "Angkor",
+    "appType": "watchface",
+    "version": { "code": 1, "name": "1.0.0" },
+    "icon": "icon.png",
+    "vender": "kimhorP",
+    "description": "Minimal green Angkor Wat watch face: dawn sky, sandstone time, steps goal and Run button.",
+    "cover": ["preview.png"]
+  },
+  "runtime": {
+    "apiVersion": { "minVersion": "4.2", "compatible": "4.2", "target": "4.2" }
+  },
+  "permissions": ["data:user.hd.step"],
+  "targets": {
+    "bip6": {
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "editable": 0,
+          "lockscreen": 0,
+          "photoscreen": 0
+        }
+      },
+      "platforms": [{ "st": "s", "dw": 390 }],
+      "designWidth": 390
+    }
+  },
+  "i18n": { "en-US": { "appName": "Angkor" } },
+  "defaultLanguage": "en-US",
+  "debug": false
+}

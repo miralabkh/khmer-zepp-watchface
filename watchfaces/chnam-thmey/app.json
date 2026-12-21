@@ -1,0 +1,35 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 20012,
+    "appName": "Chnam Thmey",
+    "appType": "watchface",
+    "version": { "code": 1, "name": "1.0.0" },
+    "icon": "icon.png",
+    "vender": "kimhorP",
+    "description": "Bright festive Khmer countryside watch face: pagoda, rice fields, ox cart, sugar palms, bunting and kites.",
+    "cover": ["preview.png"]
+  },
+  "runtime": {
+    "apiVersion": { "minVersion": "4.2", "compatible": "4.2", "target": "4.2" }
+  },
+  "permissions": ["data:user.hd.step"],
+  "targets": {
+    "bip6": {
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "editable": 0,
+          "lockscreen": 0,
+          "photoscreen": 0
+        }
+      },
+      "platforms": [{ "st": "s", "dw": 390 }],
+      "designWidth": 390
+    }
+  },
+  "i18n": { "en-US": { "appName": "Chnam Thmey" } },
+  "defaultLanguage": "en-US",
+  "debug": false
+}

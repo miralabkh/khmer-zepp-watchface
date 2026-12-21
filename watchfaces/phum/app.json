@@ -1,0 +1,51 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 20013,
+    "appName": "Phum",
+    "appType": "watchface",
+    "version": {
+      "code": 1,
+      "name": "1.0.0"
+    },
+    "icon": "icon.png",
+    "vender": "kimhorP",
+    "description": "Warm green Khmer village watch face: stilted huts, sugar palms, bunting and golden champa flowers.",
+    "cover": ["preview.png"]
+  },
+  "permissions": ["data:user.hd.step", "data:user.hd.heart_rate"],
+  "runtime": {
+    "apiVersion": {
+      "minVersion": "4.2.0",
+      "compatible": "4.2.0",
+      "target": "4.2.0"
+    }
+  },
+  "targets": {
+    "bip6": {
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "editable": 0,
+          "lockscreen": 0,
+          "photoscreen": 0
+        }
+      },
+      "platforms": [
+        {
+          "st": "s",
+          "dw": 390
+        }
+      ],
+      "designWidth": 390
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Phum"
+    }
+  },
+  "defaultLanguage": "en-US",
+  "debug": false
+}

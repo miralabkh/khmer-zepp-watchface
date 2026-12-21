@@ -94,8 +94,8 @@ Veranda cards: cream gradient `#FFF8E7` to `#F8EAC8`, 1.4 px wood border `#7A4F2
 | Battery value | 234 | 248 | 100 | 37 | `82%`, right edge 334, vertical center 266.5 |
 | Steps count | 208 | 317 | 82 | 37 | `6,240`, right edge 290, baseline aligned with goal |
 | Steps goal | 282 | 325 | 62 | 27 | `/ 8,000`, right edge 344 |
-| Heart value | 96 | 397 | 44 | 32 | `72`, left edge 96, vertical center 413 |
-| Heart unit | 134 | 411 | 40 | 18 | `BPM`, left edge 134, baseline aligned with value |
+| Heart value | 96 | 397 | 58 | 32 | `72` or `120`; left edge 96, vertical center 413, room for 3 digits |
+| Heart unit | 134 or 154 | 411 | 40 | 18 | `BPM`; left edge 134 for 2 chars, 154 for 3-digit values |
 | Gauge arcs | cx-20 | cy-20 | 40 | 40 | centers (78, 266.5), (68, 335.5), (58, 404.5) |
 | Icons | 64, 54, 44 | 252, 321, 390 | 28 | 28 | centered in rings; 0.5 px floor in hmUI |
 | RUN button | 242 | 374 | 134 | 61 | full rect is the hit area; asset `btn_run.png` |
@@ -151,8 +151,8 @@ Not yet made: app icon, store cover images, project `app.json`.
 | Battery value | `TEXT` | 234, 248, 100 x 37 | right/center, 31 px bold, `#33230F` |
 | Steps count | `TEXT` | 208, 317, 82 x 37 | right/center, 29 px bold, `#33230F` |
 | Steps goal | `TEXT` | 282, 325, 62 x 27 | right/center, 16 px, `#7F5A26` |
-| Heart value | `TEXT` | 96, 397, 44 x 32 | left/center, 28 px bold, `#33230F` |
-| Heart unit | `TEXT` | 134, 411, 40 x 18 | left/center, 14 px, `#A8452F` |
+| Heart value | `TEXT` | 96, 397, 58 x 32 | left/center, 28 px bold, `#33230F` |
+| Heart unit | `TEXT` | 134 or 154, 411, 40 x 18 | left/center, 14 px, `#A8452F`; shifts right for 3-digit heart rates |
 | Battery gauge | `ARC` | 58, 246, 40 x 40 | radius 16.25, line_width 7, start -90, `#2B7F4B` |
 | Steps gauge | `ARC` | 48, 315, 40 x 40 | radius 16.25, line_width 7, start -90, `#B96B0C` |
 | Heart gauge | `ARC` | 38, 384, 40 x 40 | radius 16.25, line_width 7, start -90, `#C9432F` |
