@@ -1,8 +1,8 @@
 {
   "configVersion": "v3",
   "app": {
-    "appId": 20012,
-    "appName": "Chnam Thmey",
+    "appId": 1143267,
+    "appName": "Khmer New Year",
     "appType": "watchface",
     "version": { "code": 1, "name": "1.0.0" },
     "icon": "icon.png",
@@ -29,7 +29,7 @@
       "designWidth": 390
     }
   },
-  "i18n": { "en-US": { "appName": "Chnam Thmey" } },
+  "i18n": { "en-US": { "appName": "Khmer New Year" } },
   "defaultLanguage": "en-US",
   "debug": false
 }
