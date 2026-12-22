@@ -8,12 +8,6 @@
 
 </div>
 
-<p align="center">
-  <img src="designs/01-angkor/mockup.png" alt="Angkor watch face with a sandstone digital clock above the five-tower Angkor Wat silhouette at dawn, step progress and an amber RUN button" width="200">
-  <img src="designs/02-chnam-thmey/mockup.png" alt="Khmer New Year watch face with a teal digital clock on a cream sun over rice paddies, a pagoda, an ox cart, kites and a red RUN button" width="200">
-  <img src="designs/03-phum/mockup.png" alt="Khmer Village watch face with a brown digital clock above stilted thatched huts, champa flowers, battery, steps and heart rate cards and a yellow RUN button" width="200">
-</p>
-
 ## What it is
 
 A set of three Zepp OS watch faces for the Amazfit Bip 6 (390 x 450, Zepp OS 5.0, API_LEVEL 4.2). Each one puts a Khmer landscape on the screen, Angkor Wat at dawn, the Khmer New Year countryside, or a stilted village, while keeping the time, date, battery and daily step progress readable at a glance on a small AMOLED display.
@@ -22,11 +16,10 @@ All three are standalone watch faces. There is no companion app, no phone-side s
 
 ## Watch faces
 
-| Face | Folder | On the face |
+| [Angkor](watchfaces/angkor) | [Chnam Thmey](watchfaces/chnam-thmey) | [Phum](watchfaces/phum) |
 | --- | --- | --- |
-| Angkor | [`watchfaces/angkor`](watchfaces/angkor) | Large sandstone time over the Angkor Wat silhouette at dawn; date, battery, steps toward the daily goal, amber RUN pill |
-| Chnam Thmey (Khmer New Year) | [`watchfaces/chnam-thmey`](watchfaces/chnam-thmey) | Teal time on a cream sun over rice paddies, a pagoda, an ox cart and kites; date ribbon, battery, steps toward the daily goal, red RUN button |
-| Phum (Khmer Village) | [`watchfaces/phum`](watchfaces/phum) | Brown digit-sprite time over stilted huts and champa flowers; battery, steps and heart rate cards, yellow RUN gate |
+| <img src="designs/01-angkor/mockup.png" alt="Angkor watch face with a sandstone digital clock above the five-tower Angkor Wat silhouette at dawn, step progress and an amber RUN button" width="240"> | <img src="designs/02-chnam-thmey/mockup.png" alt="Khmer New Year watch face with a teal digital clock on a cream sun over rice paddies, a pagoda, an ox cart, kites and a red RUN button" width="240"> | <img src="designs/03-phum/mockup.png" alt="Khmer Village watch face with a brown digital clock above stilted thatched huts, champa flowers, battery, steps and heart rate cards and a yellow RUN button" width="240"> |
+| Large sandstone time over the Angkor Wat silhouette at dawn; date, battery, steps toward the daily goal, amber RUN pill | Teal time on a cream sun over rice paddies, a pagoda, an ox cart and kites; date ribbon, battery, steps toward the daily goal, red RUN button | Brown digit-sprite time over stilted huts and champa flowers; battery, steps and heart rate cards, yellow RUN gate |
 
 ## Build
 
