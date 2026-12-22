@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="designs/01-angkor/mockup.png" alt="Angkor watch face with a sandstone digital clock above the five-tower Angkor Wat silhouette at dawn, step progress and an amber RUN button" width="200"> <img src="designs/02-chnam-thmey/mockup.png" alt="Khmer New Year watch face with a teal digital clock on a cream sun over rice paddies, a pagoda, an ox cart, kites and a red RUN button" width="200"> <img src="designs/03-phum/mockup.png" alt="Khmer Village watch face with a brown digital clock above stilted thatched huts, champa flowers, battery, steps and heart rate cards and a yellow RUN button" width="200">
-
 # khmer-zepp-watchface
 
 **Three Khmer-inspired watch faces for the Amazfit Bip 6, with a readable clock, battery, step goal and a one-tap RUN button.**
@@ -9,6 +7,12 @@
 [Watch faces](#watch-faces) · [Build](#build) · [Features](#features) · [Design files](#design-files)
 
 </div>
+
+<p align="center">
+  <img src="designs/01-angkor/mockup.png" alt="Angkor watch face with a sandstone digital clock above the five-tower Angkor Wat silhouette at dawn, step progress and an amber RUN button" width="200">
+  <img src="designs/02-chnam-thmey/mockup.png" alt="Khmer New Year watch face with a teal digital clock on a cream sun over rice paddies, a pagoda, an ox cart, kites and a red RUN button" width="200">
+  <img src="designs/03-phum/mockup.png" alt="Khmer Village watch face with a brown digital clock above stilted thatched huts, champa flowers, battery, steps and heart rate cards and a yellow RUN button" width="200">
+</p>
 
 ## What it is
 
